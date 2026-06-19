@@ -24,7 +24,6 @@ services:
   - type: web
     name: healthconnect-pharmacy
     runtime: static
-    plan: free
     rootDir: pharmacy-portal/frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
@@ -37,7 +36,6 @@ services:
   - type: web
     name: healthconnect-patient
     runtime: static
-    plan: free
     rootDir: patient-portal/frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
@@ -46,7 +44,6 @@ services:
   - type: web
     name: healthconnect-doctor
     runtime: static
-    plan: free
     rootDir: doctor-portal/frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
@@ -55,7 +52,6 @@ services:
   - type: web
     name: healthconnect-hospital-admin
     runtime: static
-    plan: free
     rootDir: hospital-admin-portal/frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
